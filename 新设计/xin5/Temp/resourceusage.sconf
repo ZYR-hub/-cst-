@@ -1,0 +1,15 @@
+FeatureKeywords:string:modeler:model:anchorpoints, modeler:model:anchorpoints:saving, DELETERESULTS:M0P0, mesh::background::boolean, meshloading:problem_class_only, mesh:workflow:LegacyInput_from_CST_Studio_2020, mesh:workflow:nru, mesh:workflow:boolean, mesh:workflow:boolean:advanced, mesh::attributes:rstepw, mesh:lib:blsurf, solver:hf:fd:task:1, monitor:resultfilemap:load, monitor:scaling:peak, mesh:tet:adaptive:anisotropicedge, la:precond:pdss7, DenseInitDangerousDim, monitor:resultfilemap:save, solver:hf:fd:meshenhancement, la:iterative, la:parallel_excitation:block, mesh:tet:adaptive:fsample:recalc, solver:hf:fd:samples:17, background:normal, boundary:expanded open:xmax, boundary:expanded open:xmin, boundary:expanded open:ymax, boundary:expanded open:ymin, boundary:expanded open:zmax, boundary:expanded open:zmin, boundary:open:ConvPML, lineqssolver:setting:acceleratedrestart, material:disp:eps, material:disp:modelnth, mesh:tet, mesh:tet:autocurvature, mesh:tet:curved, mesh:tet:curved:3, monitor:power:1d, solver:hf:fd, solver:hf:fd:generalpurpose:tet, solver:hf:fd:order:2, solver:hf:fd:portloss, source:waveguide port:active, source:waveguide port:inhomogeneous, source:waveguide port:internal port, units:Capacitance:F, units:Conductance:S, units:Current:A, units:Frequency:GHz, units:Inductance:H, units:Length:mm, units:Resistance:Ohm, units:Temperature:Kelvin, units:Time:ns, units:Voltage:V, solver:pp:sparameter:sensitivityanalysis, solver:pp:sparameter:basicbranch, solver:pp:sparameter:unnorm, solver:pp:sparameter:calcyz, solver:pp:sparameter:calcvswr, solver:pp:sparameter:updatebalance, SMatrix:NCutoffs, acceleration:cpu:1, acceleration:mpi:0, lineqssolver:setting:auto, lineqssolver:setting:treecotree, mesh:tet:adaptive, DELETERESULTS:M000, solver:hf:fd:samples:15, solver:hf:fd:samples:16, source:waveguide port:multipin, visualization:field_plot:default_engine, modeler:model:anchorpoints:loading, modeler:load:fastloading
+LastWorkflowState:string:tetmesh:success
+solver_hf_tet_fd/InitialFreePhysicalInMB:int:3340
+solver_hf_tet_fd/MaxResidentSizeInMB:int:529
+solver_hf_tet_fd/MaxResidentSizeMiB:int:645
+solver_hf_tet_fd/MinFreePhysicalInMB:int:2863
+solver_pp/InitialFreePhysicalInMB:int:3324
+solver_pp/MaxResidentSizeInMB:int:26
+solver_pp/MaxResidentSizeMiB:int:10
+solver_pp/MinFreePhysicalInMB:int:3322
+tetmesh/InitialFreePhysicalInMB:int:3322
+tetmesh/MaxResidentSizeInMB:int:119
+tetmesh/MaxResidentSizeMiB:int:126
+tetmesh/MinFreePhysicalInMB:int:3310
+---

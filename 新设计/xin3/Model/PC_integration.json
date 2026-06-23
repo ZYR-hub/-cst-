@@ -1,0 +1,69 @@
+{
+   "execution": {
+      "classname": "SMAPowerByEmagHPCFrame",
+      "libname": "SMAPowerByEmagUI"
+   },
+   "inputVariables": [
+      {
+         "name": "z0",
+         "type": "float",
+         "value": 1.6
+      },
+      {
+         "name": "z1",
+         "type": "float",
+         "value": 1.635
+      },
+      {
+         "name": "z2",
+         "type": "float",
+         "value": -0.035
+      },
+      {
+         "name": "x",
+         "type": "float",
+         "value": 13.0
+      },
+      {
+         "name": "Epsilon_r",
+         "type": "float",
+         "value": 4.3
+      },
+      {
+         "name": "TraceWidth",
+         "type": "float",
+         "value": 3.3
+      },
+      {
+         "name": "GapWidth",
+         "type": "float",
+         "value": 0.4
+      },
+      {
+         "name": "TraceThickness",
+         "type": "float",
+         "value": 0.0
+      },
+      {
+         "name": "SubstrateHeight",
+         "type": "float",
+         "value": 66.0
+      },
+      {
+         "name": "GroundThickness",
+         "type": "float",
+         "value": 0.0
+      },
+      {
+         "name": "SubstrateWidth",
+         "type": "float",
+         "value": 66.0
+      },
+      {
+         "name": "Length",
+         "type": "string",
+         "value": ""
+      }
+   ],
+   "outputVariables": []
+}

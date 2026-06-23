@@ -1,0 +1,64 @@
+{
+    "parameters": [
+        {
+            "expr": "1.6",
+            "name": "z0",
+            "value": "1.6"
+        },
+        {
+            "expr": "1.635",
+            "name": "z1",
+            "value": "1.635"
+        },
+        {
+            "expr": "-0.035",
+            "name": "z2",
+            "value": "-0.035"
+        },
+        {
+            "expr": "13",
+            "name": "x",
+            "value": "13"
+        },
+        {
+            "expr": "4.3",
+            "name": "Epsilon_r",
+            "value": "4.3"
+        },
+        {
+            "expr": "3.3",
+            "name": "TraceWidth",
+            "value": "3.3"
+        },
+        {
+            "expr": "0.4",
+            "name": "GapWidth",
+            "value": "0.4"
+        },
+        {
+            "expr": "0",
+            "name": "TraceThickness",
+            "value": "0"
+        },
+        {
+            "expr": "66",
+            "name": "SubstrateHeight",
+            "value": "66"
+        },
+        {
+            "expr": "0",
+            "name": "GroundThickness",
+            "value": "0"
+        },
+        {
+            "expr": "66",
+            "name": "SubstrateWidth",
+            "value": "66"
+        },
+        {
+            "expr": "",
+            "name": "Length"
+        }
+    ],
+    "version": 1
+}

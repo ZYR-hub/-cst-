@@ -1,0 +1,279 @@
+[22:06:21] -------- TetMesher Log --------
+[22:06:21] Build Number: 20200908; ID: 2021.0 Release from 2020-09-08 (change 810960); Date: 2020-09-08; ACIS version: 30.0.1, SPAresabs & SPAresnor: 1e-06, 1e-10; Problem class: High Frequency
+[22:06:21] - Reading information
+[22:06:21] - Building single body
+[22:06:21] Found 527 faces.
+[22:06:21] Choosing Advanced Boolean Loop...
+[22:06:21] Volume Attributes enabled
+[22:06:21] Attaching Volume Attributes
+[22:06:21] Sorted out 80 special bodies.
+[22:06:21] Processing 4 entities.
+[22:06:21] Queue Size: 1
+[22:06:21] Combining solid component1:zuo and solid component1:zuo_1 (Pair #1 out of 2)
+[22:06:21] Adding solid component1:fr4 to solid component1:kuidian (Pair #2 out of 2)
+[22:06:21] Processing 2 entities.
+[22:06:21] Queue Size: 1
+[22:06:21] Adding Compound Body to Compound Body (Pair #1 out of 1)
+[22:06:21] Exiting Boolean Unite Module.
+[22:06:21] Added Compound Body (ID: 277, 250, 28, 55) to model
+[22:06:21] Added background material (ID: 1) to model
+[22:06:21] Added background material (extended) (ID: 304) to model
+[22:06:21] Added background material (extended) (ID: 331) to model
+[22:06:21] Added background material (extended) (ID: 358) to model
+[22:06:21] Added background material (extended) (ID: 385) to model
+[22:06:21] Added background material (extended) (ID: 412) to model
+[22:06:21] Added background material (extended) (ID: 439) to model
+[22:06:21] Added background material (extended) (ID: 466) to model
+[22:06:21] Added background material (extended) (ID: 493) to model
+[22:06:21] Added background material (extended) (ID: 520) to model
+[22:06:21] Added background material (extended) (ID: 547) to model
+[22:06:21] Added background material (extended) (ID: 574) to model
+[22:06:21] Added background material (extended) (ID: 601) to model
+[22:06:21] Added background material (extended) (ID: 628) to model
+[22:06:22] Added background material (extended) (ID: 655) to model
+[22:06:22] Added background material (extended) (ID: 682) to model
+[22:06:22] Added background material (extended) (ID: 709) to model
+[22:06:22] Added background material (extended) (ID: 736) to model
+[22:06:22] Added background material (extended) (ID: 763) to model
+[22:06:22] Added background material (extended) (ID: 790) to model
+[22:06:22] Added background material (extended) (ID: 817) to model
+[22:06:22] Added background material (extended) (ID: 844) to model
+[22:06:22] Added background material (extended) (ID: 871) to model
+[22:06:22] Added background material (extended) (ID: 898) to model
+[22:06:22] Added background material (extended) (ID: 925) to model
+[22:06:22] Added background material (extended) (ID: 952) to model
+[22:06:22] Added background material (extended) (ID: 979) to model
+[22:06:22] Added background material (extended) (ID: 1006) to model
+[22:06:22] Added background material (extended) (ID: 1033) to model
+[22:06:22] Added background material (extended) (ID: 1060) to model
+[22:06:22] Added background material (extended) (ID: 1087) to model
+[22:06:22] Added background material (extended) (ID: 1114) to model
+[22:06:22] Added background material (extended) (ID: 1141) to model
+[22:06:22] Added background material (extended) (ID: 1168) to model
+[22:06:22] Added background material (extended) (ID: 1195) to model
+[22:06:22] Added background material (extended) (ID: 1222) to model
+[22:06:22] Added background material (extended) (ID: 1249) to model
+[22:06:22] Added background material (extended) (ID: 1276) to model
+[22:06:22] Added background material (extended) (ID: 1303) to model
+[22:06:22] Added background material (extended) (ID: 1330) to model
+[22:06:22] Added background material (extended) (ID: 1357) to model
+[22:06:22] Added background material (extended) (ID: 1384) to model
+[22:06:22] Added background material (extended) (ID: 1411) to model
+[22:06:22] Added background material (extended) (ID: 1438) to model
+[22:06:22] Added background material (extended) (ID: 1465) to model
+[22:06:22] Added background material (extended) (ID: 1492) to model
+[22:06:22] Added background material (extended) (ID: 1519) to model
+[22:06:22] Added background material (extended) (ID: 1546) to model
+[22:06:22] Added background material (extended) (ID: 1573) to model
+[22:06:22] Added background material (extended) (ID: 1600) to model
+[22:06:22] Added background material (extended) (ID: 1627) to model
+[22:06:22] Added background material (extended) (ID: 1654) to model
+[22:06:22] Added background material (extended) (ID: 1681) to model
+[22:06:22] Added background material (extended) (ID: 1708) to model
+[22:06:22] Added background material (extended) (ID: 1735) to model
+[22:06:22] Added background material (extended) (ID: 1762) to model
+[22:06:22] Added background material (extended) (ID: 1789) to model
+[22:06:22] Added background material (extended) (ID: 1816) to model
+[22:06:22] Added background material (extended) (ID: 1843) to model
+[22:06:22] Added background material (extended) (ID: 1870) to model
+[22:06:22] Added background material (extended) (ID: 1897) to model
+[22:06:22] Added background material (extended) (ID: 1924) to model
+[22:06:22] Added background material (extended) (ID: 1951) to model
+[22:06:22] Added background material (extended) (ID: 1978) to model
+[22:06:22] Added background material (extended) (ID: 2005) to model
+[22:06:22] Added background material (extended) (ID: 2032) to model
+[22:06:22] Added background material (extended) (ID: 2059) to model
+[22:06:22] Added background material (extended) (ID: 2086) to model
+[22:06:22] Added background material (extended) (ID: 2113) to model
+[22:06:22] Added background material (extended) (ID: 2140) to model
+[22:06:22] Added background material (extended) (ID: 2167) to model
+[22:06:22] Added background material (extended) (ID: 2194) to model
+[22:06:22] Added background material (extended) (ID: 2221) to model
+[22:06:22] Added background material (extended) (ID: 2248) to model
+[22:06:22] Added background material (extended) (ID: 2275) to model
+[22:06:22] Added background material (extended) (ID: 2302) to model
+[22:06:22] Added background material (extended) (ID: 2329) to model
+[22:06:22] Added background material (extended) (ID: 2356) to model
+[22:06:22] Added background material (extended) (ID: 2383) to model
+[22:06:22] Added waveguide port 1 (ID: 2410) to model
+[22:06:22] -- Building object info
+[22:06:22] -- OK
+[22:06:22] - Storing model cells
+[22:06:22] - OK
+[22:06:22] Creating ModelDatabase
+[22:06:22] - Mesh sizes: global mesh size near to model = 3.6000000000000001e+00
+              min requested = 3.6000000000000001e+00
+              max requested = 1.3589320095687613e+01
+[22:06:22] - OK
+[22:06:22] Temporary directory: "C:\Users\戴尔\Desktop\毕设\新设计\xin3\Temp\1-temp.tet"
+[22:06:22] [CADSurf] MeshGems Version: MeshGems-Core 2.10-1
+[22:06:22] [CADSurf] === Begin: PreCAD-related parameters ===
+[22:06:22] [CADSurf] == CADSurf Parameters == 
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "use_precad",  "yes")
+[22:06:22] [CADSurf] Bounding box diagonal = 1.6275251838424035e+02
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "remove_nano_edges",  "0")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "discard_input_topology",  "0")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "process_3d_topology",  "0")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "discard_input_2d_topology",  "0")
+[22:06:22] [CADSurf] Default periodic tolerance (1e-4*diag) = 1.6275251838424036e-02
+[22:06:22] [CADSurf] Minimum periodic tolerance = 1.0000000000000001e-05
+[22:06:22] [CADSurf] Setting it to max( 1.0000000000000001e-05, 1.6275251838424036e-02 )
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "periodic_tolerance",  "0.016275251838424036")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "remove_duplicate_cad_faces",  "0")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "remove_tiny_uv_edges",  "0")
+[22:06:22] [CADSurf] === End: PreCAD-related parameters ===
+[22:06:22] [CADSurf] ==
+[22:06:22] [CADSurf] == CADSurf Parameters == 
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "verbose",  "3")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "geometric_size_mode",  "local")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "physical_size_mode",  "local")
+[22:06:22] [CADSurf] 	 Max user size    = 1.3589320095687613e+01
+[22:06:22] [CADSurf] 	 Global size near = 3.6000000000000001e+00
+[22:06:22] [CADSurf] 	 Global size far  = 1.3589320095687613e+01
+[22:06:22] [CADSurf] 	 Upper size bound = 1.3589320095687613e+01
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "max_size",  "13.589320095687613")
+[22:06:22] [CADSurf] 	Calculating min. mesh size for CADSurf...
+[22:06:22] [CADSurf] 	Diagonal of model + background box: 1.6275251838424035e+02
+[22:06:22] [CADSurf] 	Min. mesh size by diagonal (1e-3 x diagonal): 1.6275251838424035e-01
+[22:06:22] [CADSurf] 	Diagonal of model: 4.4669645454156004e+01
+[22:06:22] [CADSurf] 	Min. mesh size of model: 3.6000000000000001e+00
+[22:06:22] [CADSurf] 	Max. cell defined by user (near to model): 3.6000000000000001e+00
+[22:06:22] [CADSurf] 	Min. cell defined by user: 0.0000000000000000e+00
+[22:06:22] [CADSurf] 	Min. cell used for calculation: 3.6000000000000004e-02
+[22:06:22] [CADSurf] 	Note: min. mesh size by diagonal is too large, consider using (0.01 x max. cell = 3.6000000000000004e-02)
+[22:06:22] [CADSurf] Geometric refinement uses "min_size" setting.
+[22:06:22] [CADSurf] CADSurf "min_size" is set to min. cell: 3.6000000000000004e-02
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "min_size",  "0.036000000000000004")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "max_number_of_points_per_patch",  "0")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "element_generation",  "local")
+[22:06:22] [CADSurf] Setting Triangle as default element type
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "gradation",  "1.5")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "volume_gradation",  "2")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "patch_independent",  "0")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "remove_tiny_edges",  "0")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "optimise_tiny_edges",  "0")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "tiny_edge_respect_geometry",  "1")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "CheckWellDefined",  "8")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "anisotropic",  "1")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "anisotropic_ratio",  "5")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "correct_surface_intersections",  "1")
+[22:06:22] [CADSurf] meshgems_cadsurf_set_param(css, "intersection_processing_max_cost",  "15")
+[22:06:22] [CADSurf] ==
+[22:06:22] [CADSurf] Status: OK
+[22:06:22] [CADSurf] Number of intersecting edges: 0, total edge count: 606
+[22:06:22] [CADSurf] Number of intersecting faces: 0
+[22:06:22] [CADSurf] - Mesh stats: N=939, E=606, T=2207, Q=0
+[22:06:22] [CADSurf] Testing watertightness
+[22:06:22] [CADSurf] - Faceted model is not watertight
+[22:06:22] [CADSurf] - OK
+[22:06:22] Creating volume mesh from surface mesh - begin
+[22:06:22] Volume meshing: 8 threads will be allocated to mesh 28 sub-domains.
+[22:06:22] - Submitting for meshing subdomain 1 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 2 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 3 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 4 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 5 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 6 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 7 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 8 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 9 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 10 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 11 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 12 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 13 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 14 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 15 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 16 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 17 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 18 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 19 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 20 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 21 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 22 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 23 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 24 of 28
+[22:06:22]      Name: solid component1:fr4
+[22:06:22] - Submitting for meshing subdomain 25 of 28
+[22:06:22]      Name: background material
+[22:06:22] - Submitting for meshing subdomain 26 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 27 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:22] - Submitting for meshing subdomain 28 of 28
+[22:06:22]      Name: background material (extended)
+[22:06:31] - Number of elements for background material (extended):24
+[22:06:31] - Number of elements for background material (extended):24
+[22:06:31] - Number of elements for background material (extended):24
+[22:06:31] - Number of elements for background material (extended):24
+[22:06:31] - Number of elements for background material (extended):28
+[22:06:31] - Number of elements for background material (extended):24
+[22:06:31] - Number of elements for background material (extended):24
+[22:06:31] - Number of elements for background material (extended):24
+[22:06:31] - Number of elements for background material (extended):72
+[22:06:31] - Number of elements for background material (extended):72
+[22:06:31] - Number of elements for background material (extended):72
+[22:06:31] - Number of elements for background material (extended):72
+[22:06:31] - Number of elements for background material (extended):109
+[22:06:31] - Number of elements for background material (extended):120
+[22:06:31] - Number of elements for background material (extended):115
+[22:06:31] - Number of elements for background material (extended):120
+[22:06:31] - Number of elements for background material (extended):96
+[22:06:31] - Number of elements for background material (extended):96
+[22:06:31] - Number of elements for background material (extended):96
+[22:06:31] - Number of elements for background material (extended):96
+[22:06:31] - Number of elements for background material (extended):325
+[22:06:31] - Number of elements for background material (extended):209
+[22:06:31] - Number of elements for background material (extended):232
+[22:06:31] - Number of elements for solid component1:fr4:595
+[22:06:31] - Number of elements for background material:3234
+[22:06:31] - Number of elements for background material (extended):238
+[22:06:31] - Number of elements for background material (extended):209
+[22:06:31] - Number of elements for background material (extended):311
+[22:06:31] - Volume mesh stats: Nb nodes = 1388, Nb edges = 606, Nb surface elements = 2207, Nb tets = 6685
+[22:06:31] Creating volume mesh from surface mesh - done
+[22:06:31] Using generalized mesh output routines.
+[22:06:31] Writing Bc file
+[22:06:31] Writing gex file for volume mesh
+[22:06:31] Running model geometry simplification... 
+[22:06:31] Model geometry simplification: 0 seconds
+[22:06:31] Using generalized UID topology and model geometry output
+[22:06:31] Writing topot.tet...
+[22:06:31] Done (topot.tet)
+[22:06:31] Writing moegeom.tet ...
+[22:06:31] Done (moegeom.tet) 
+[22:06:31] Mesh curving:
+[22:06:31]     available cores:   8
+[22:06:31]     number of threads: 8
+[22:06:31] Curving elements
+[22:06:31]  Curve elements, order = 3
+
+[22:06:31]  WARNING: Some edges not in geometry!
+
+[22:06:31] 
+#### Feedback Report Begins ####
+#### Feedback Report Ends ####
+
+[22:06:31] Done

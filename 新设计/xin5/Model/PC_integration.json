@@ -1,0 +1,34 @@
+{
+   "execution": {
+      "classname": "SMAPowerByEmagHPCFrame",
+      "libname": "SMAPowerByEmagUI"
+   },
+   "inputVariables": [
+      {
+         "name": "z0",
+         "type": "float",
+         "value": 1.52
+      },
+      {
+         "name": "z1",
+         "type": "float",
+         "value": 1.555
+      },
+      {
+         "name": "z3",
+         "type": "float",
+         "value": -0.035
+      },
+      {
+         "name": "x",
+         "type": "float",
+         "value": 25.0
+      },
+      {
+         "name": "x1",
+         "type": "string",
+         "value": "25-2.85/2"
+      }
+   ],
+   "outputVariables": []
+}

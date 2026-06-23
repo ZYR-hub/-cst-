@@ -1,0 +1,20 @@
+{
+    "parameters": [
+        {
+            "expr": "2",
+            "name": "z0",
+            "value": "2"
+        },
+        {
+            "expr": "2.035",
+            "name": "z1",
+            "value": "2.035"
+        },
+        {
+            "expr": "35/2",
+            "name": "x",
+            "value": "17.5"
+        }
+    ],
+    "version": 1
+}

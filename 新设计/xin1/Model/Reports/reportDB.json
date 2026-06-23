@@ -1,0 +1,28 @@
+{
+    "lastModifiedBy": {
+        "build": 20200908,
+        "major": 2021,
+        "patch": 0
+    },
+    "reports": [
+        {
+            "items": [
+                {
+                    "description": "",
+                    "module": "ModelerViewer",
+                    "name": "Dimensions\\Dimension1",
+                    "options": "{\"addOverlay\":true}",
+                    "screenshotFilepath": "ef0d0f1d6bd2430abd49eacf965bfe3f\\b37b4ca68c2e4e69afa976cc222778cf.png",
+                    "sortkey": 0,
+                    "treePath": "[\"Dimensions\\\\Dimension1\"]",
+                    "uid": "b37b4ca68c2e4e69afa976cc222778cf",
+                    "vis3DFilepath": ""
+                }
+            ],
+            "name": "Report 1",
+            "pathName": "ef0d0f1d6bd2430abd49eacf965bfe3f",
+            "uid": "ef0d0f1d6bd2430abd49eacf965bfe3f"
+        }
+    ],
+    "version": 20200327
+}
